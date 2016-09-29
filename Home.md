@@ -32,14 +32,14 @@ Download and install the latest version from http://nodejs.org.
 Creating a new bundle means doing the following steps:
 - Running npm to fetch bower (see package.json)
 - Running bower to fetch all dependencies (see bower.json)
-- Running the requirejs bundler to combine all dependencies to one single file (see build.js and src/patterns.js)
+- Running the requirejs bundler to combine all dependencies to one single file (see build.js, main.js and src/patterns.js)
 
 To make it easier, all necessary commands are available in a Makefile. You can do the following commands:
 
-- make bundle 
+- `make bundle` or just `make`
   Runs npm, bower and requirejs, outputs a bundle.js
 
-- make clean
+- `make clean`
   removes all downloaded dependencies and caches.
 
 ### Releasing a bundle
