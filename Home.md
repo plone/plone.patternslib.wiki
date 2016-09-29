@@ -22,3 +22,30 @@ The plone.patternslib package contains
 - the necessary registration to make it show up in the resource registry
 - Browser views that demo the current functionality
 - Configuration files necessary to download and compile a new bundle of patterns.
+
+### Create a new bundle
+
+You need to have the Node package manager installed in your system for this to work.
+The Node package manager is a tool to download and manage javascript dependencies. We use it to build the patterns bundle.
+Download and install the latest version from http://nodejs.org.
+
+Creating a new bundle means doing the following steps:
+- Running npm to fetch bower (see package.json)
+- Running bower to fetch all dependencies (see bower.json)
+- Running the requirejs bundler to combine all dependencies to one single file (see build.js and src/patterns.js)
+
+To make it easier, all necessary commands are available in a Makefile. You can do the following commands:
+
+- make bundle 
+  Runs npm, bower and requirejs, outputs a bundle.js
+
+- make clean
+  removes all downloaded dependencies and caches.
+
+### Releasing a bundle
+
+Releasing a bundle means checking it into the plone.patternslib repository and releasing plone.patternslib. The javascript dependencies of a bundle are not checked in. 
+
+Once you have created your new bundle using `make bundle`, you can test it and commit it if you are happy.
+
+
