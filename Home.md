@@ -44,7 +44,12 @@ To make it easier, all necessary commands are available in a Makefile. You can d
 
 ### Releasing a bundle
 
-Releasing a bundle means checking it into the plone.patternslib repository and releasing plone.patternslib. The javascript dependencies of a bundle are not checked in. 
+Releasing a bundle means:
+
+- committing it into the plone.patternslib repository and then
+- releasing plone.patternslib as an egg. 
+
+The javascript dependencies of a bundle are not checked in. 
 
 Once you have created your new bundle using `make bundle`, you can test it and commit it if you are happy.
 
