@@ -11,7 +11,8 @@ Plone 5 already uses a similar js framework called mockup (which is derived from
 ## How to use plone.patternslib?
 
 - Add plone.patternslib to your egg section in buildout
-- Start plone and access /Plone/@@pat-switch. It worked if you can click the buttons and the colour changes.
+- Install Plone Patternslib into your site, via Site Setup -> Add-ons
+- Start plone and access /Plone/@@pat-switch. If you can click the buttons and the colour changes, then the installation has worked.
 - Look at the examples to get an idea of the available patterns
 
 ## How to develop plone.patternslib?
@@ -33,7 +34,7 @@ Creating a new bundle means doing the following steps:
 - Running bower to fetch all dependencies (see bower.json)
 - Running the requirejs bundler to combine all dependencies to one single file (see build.js, main.js and src/patterns.js)
 
-To make it easier, all necessary commands are available in a Makefile. You can do the following commands:
+To make it easier, all necessary commands are available in a Makefile, located in src/plone/patternslib/static. You can do the following commands:
 
 - `make bundle` or just `make`
   Runs npm, bower and requirejs, outputs a bundle.js
