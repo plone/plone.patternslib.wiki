@@ -13,7 +13,6 @@ Plone 5 already uses a similar js framework called mockup (which is derived from
 - Add plone.patternslib to your egg section in buildout
 - Start plone and access /Plone/@@pat-switch. It worked if you can click the buttons and the colour changes.
 - Look at the examples to get an idea of the available patterns
-- Take a look at pysailors talk from ploneconf2016, he shows what is possible :)
 
 ## How to develop plone.patternslib?
 
